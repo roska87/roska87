@@ -1,31 +1,20 @@
-<img src="https://roska87.github.io/img/ari.jpg" width="110" align="left" alt="Drawing of Ari with his dog Metzíe">
+<p align="center">
+  <img src="assets/ari.png" width="150" height="150" alt="Drawing of Ari with his dog Metzíe">
+</p>
 
-# Ari Rostkier
+<h3 align="center">Hi, I'm Ari 👋</h3>
 
-I make software, and not only software. Most of it works.<br>*Hago software, y no solo software. La mayoría funciona.*
+<p align="center">
+  I make software, and not only software. Most of it works.<br>
+  <sub><i>Hago software, y no solo software. La mayoría funciona.</i></sub>
+</p>
 
-<br clear="left">
+<br>
 
-## Published apps
+<h3 align="center">Apps I've published</h3>
 
-<table>
-<tr>
-<td><img src="https://roska87.github.io/img/runwave.png" width="56" alt=""></td>
-<td><b>Runwave</b> · <a href="https://apps.apple.com/app/id6836935765">App Store</a><br>Structured running workouts, from your phone to your watch.<br><sub>iPhone · iPad · Apple Watch · Android (coming soon)</sub></td>
-</tr>
-<tr>
-<td><img src="https://roska87.github.io/img/crisol.png" width="56" alt=""></td>
-<td><b>Crisol</b> · <a href="https://apps.apple.com/app/id6824268248">App Store</a><br>Personal finances: what you have today, what's committed on your cards, and what's coming.<br><sub>iPhone</sub></td>
-</tr>
-<tr>
-<td><img src="https://roska87.github.io/img/incide.png" width="56" alt=""></td>
-<td><b>Incide</b> · <a href="https://apps.apple.com/uy/app/id6822997542">App Store</a><br>A crowd-sourced map of incidents, made by people.<br><sub>iPhone</sub></td>
-</tr>
-</table>
-
-## Elsewhere
-
-- Website: [roska87.github.io](https://roska87.github.io/)
-- Email: [roska.lab@gmail.com](mailto:roska.lab@gmail.com)
-- LinkedIn: [arirostkier](https://www.linkedin.com/in/arirostkier)
-- Instagram: [@arostkier](https://www.instagram.com/arostkier/)
+<p align="center">
+  <a href="https://apps.apple.com/app/id6836935765"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/runwave-dark.svg"><img src="assets/runwave-light.svg" width="270" alt="Runwave: structured running workouts, from your phone to your watch. iPhone, iPad, Apple Watch; Android coming soon. On the App Store."></picture></a>
+  <a href="https://apps.apple.com/app/id6824268248"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crisol-dark.svg"><img src="assets/crisol-light.svg" width="270" alt="Crisol: personal finances. iPhone. On the App Store."></picture></a>
+  <a href="https://apps.apple.com/uy/app/id6822997542"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/incide-dark.svg"><img src="assets/incide-light.svg" width="270" alt="Incide: a crowd-sourced map of incidents, made by people. iPhone. On the App Store."></picture></a>
+</p>

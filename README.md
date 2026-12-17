@@ -1,15 +1,6 @@
 <p align="center">
-  <img src="assets/ari.png" width="150" height="150" alt="Drawing of Ari with his dog Metzíe">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/encabezado-dark.svg"><img src="assets/encabezado-light.svg" width="840" alt="Drawing of Ari with his dog Metzíe. Hi, I'm Ari. I make software, and not only software. Most of it works. Hago software, y no solo software. La mayoría funciona."></picture>
 </p>
-
-<h3 align="center">Hi, I'm Ari 👋</h3>
-
-<p align="center">
-  I make software, and not only software. Most of it works.<br>
-  <sub><i>Hago software, y no solo software. La mayoría funciona.</i></sub>
-</p>
-
-<br>
 
 <h3 align="center">Apps I've published</h3>
 
